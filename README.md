@@ -27,7 +27,7 @@ $$Q(s,a) \leftarrow Q(s,a) + \alpha \left[ R + \gamma \max_{a'} Q(s',a') - Q(s,a
 * **Win Rate Progression:** Reached optimal stochastic win rate (~75% due to environment randomness).
 
 <!-- INSERT WIN RATE / EPSILON DECAY GRAPH HERE -->
-> `![Training Metrics](assets/slippery_frozen_lake.png)`
+> ![Training Metrics](assets/slippery_frozen_lake.png)
 
 ---
 
@@ -40,7 +40,7 @@ Because the state space is composed of continuous floating-point values (cart ve
 ### Visuals & Metrics
 <!-- INSERT CARTPOLE GIF HERE -->
 > *The DQN balancing the pole at a perfect 500 reward limit.*
-> `![CartPole Balancing](assets/cartpole_champion.gif)`
+> ![CartPole Balancing](assets/cartpole_champion.gif)
 
 **Logged Data & Graphs:**
 * **Network Architecture:** 3-layer MLP (Input: 4 -> 128 -> 128 -> Output: 2).
@@ -48,7 +48,7 @@ Because the state space is composed of continuous floating-point values (cart ve
 * **Loss Curve:** Huber Loss minimized via Adam Optimizer.
 
 <!-- INSERT REWARD PROGRESSION GRAPH HERE -->
-> `![DQN Reward Graph](assets/cartPole.png)`
+> ![DQN Reward Graph](assets/cartPole.png)
 
 ---
 
@@ -61,7 +61,7 @@ An episodic reinforcement learning model that derives optimal Blackjack basic st
 ### Visuals & Metrics
 <!-- INSERT STATE-VALUE HEATMAP OR GAMEPLAY SCREENSHOT HERE -->
 > *The agent's learned policy compared against optimal casino basic strategy.*
-> `![Blackjack Policy Matrix](assets/blackjack_policy.png)`
+> ![Blackjack Policy Matrix](assets/blackjack_policy.png)
 
 **Evaluation Over 10,000 Hands (Zero Exploration):**
 * **Win Rate:** ~42.5%
@@ -82,7 +82,7 @@ $$UCB = \frac{W}{N} + c \sqrt{\frac{\ln(N_{\text{parent}})}{N}}$$
 ### Visuals & Metrics
 <!-- INSERT TERMINAL GIF OF AI BLOCKING A HUMAN TRAP -->
 > *The AI calculating 2,000 rollouts in real-time to foresee and block a trap.*
-> `![MCTS Terminal Gameplay](assets/tictactoe_mcts.gif)`
+> ![MCTS Terminal Gameplay](assets/tictactoe_mcts.gif)
 
 **Logged Data:**
 * **Search Depth:** 2,000 Monte Carlo rollouts per AI turn.
