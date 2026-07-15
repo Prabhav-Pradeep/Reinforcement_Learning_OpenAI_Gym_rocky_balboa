@@ -21,14 +21,13 @@ $$Q(s,a) \leftarrow Q(s,a) + \alpha \left[ R + \gamma \max_{a'} Q(s',a') - Q(s,a
 ### Visuals & Metrics
 <!-- INSERT FROZEN LAKE GIF HERE -->
 > *Agent successfully navigating the 4x4 grid after 10,000 training episodes.*
-> `![Trained Agent Gameplay](assets/frozen_lake.gif)`
 
 **Logged Data & Graphs:**
 * **Exploration vs Exploitation:** $\epsilon$ decayed from $1.0$ to $0.01$ over 10,000 episodes.
 * **Win Rate Progression:** Reached optimal stochastic win rate (~75% due to environment randomness).
 
 <!-- INSERT WIN RATE / EPSILON DECAY GRAPH HERE -->
-> `![Training Metrics](assets/frozen_lake_metrics.png)`
+> `![Training Metrics](assets/slippery_frozen_lake.png)`
 
 ---
 
@@ -41,7 +40,7 @@ Because the state space is composed of continuous floating-point values (cart ve
 ### Visuals & Metrics
 <!-- INSERT CARTPOLE GIF HERE -->
 > *The DQN balancing the pole at a perfect 500 reward limit.*
-> `![CartPole Balancing](assets/cartpole.gif)`
+> `![CartPole Balancing](assets/cartpole_champion.gif)`
 
 **Logged Data & Graphs:**
 * **Network Architecture:** 3-layer MLP (Input: 4 -> 128 -> 128 -> Output: 2).
@@ -49,7 +48,7 @@ Because the state space is composed of continuous floating-point values (cart ve
 * **Loss Curve:** Huber Loss minimized via Adam Optimizer.
 
 <!-- INSERT REWARD PROGRESSION GRAPH HERE -->
-> `![DQN Reward Graph](assets/cartpole_reward.png)`
+> `![DQN Reward Graph](assets/cartPole.png)`
 
 ---
 
